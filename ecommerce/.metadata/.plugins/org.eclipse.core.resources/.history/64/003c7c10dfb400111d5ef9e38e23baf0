@@ -1,0 +1,5 @@
+package com.marketgrid.product.repository;
+
+public interface ProductRepository {
+
+}

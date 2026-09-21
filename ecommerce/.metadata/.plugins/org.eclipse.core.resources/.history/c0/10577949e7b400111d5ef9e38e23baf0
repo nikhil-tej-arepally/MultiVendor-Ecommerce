@@ -1,0 +1,5 @@
+package com.marketgrid.order.service;
+
+public class OrderService {
+
+}

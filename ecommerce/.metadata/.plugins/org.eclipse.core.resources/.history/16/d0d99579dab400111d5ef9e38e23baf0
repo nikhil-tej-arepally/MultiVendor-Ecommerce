@@ -1,0 +1,5 @@
+package com.marketgrid.vendor.service;
+
+public class VendorService {
+
+}

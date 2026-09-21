@@ -1,0 +1,41 @@
+spring.application.name=api-gateway
+# ---------- Server ----------
+server.port=8080
+
+
+# ---------- Eureka Client ----------
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+eureka.instance.prefer-ip-address=true
+
+# ============================================
+#   ROUTES  (lb:// = resolved via Eureka)
+#   Services that don't exist yet will return
+#   503 until their part is built - EXPECTED
+# ============================================
+
+# ---- User Service (Part 3) ----
+spring.cloud.gateway.routes[0].id=user-service
+spring.cloud.gateway.routes[0].uri=lb://user-service
+spring.cloud.gateway.routes[0].predicates[0]=Path=/api/auth/**,/api/users/**
+
+# ---- Vendor Service (Part 5) ----
+spring.cloud.gateway.routes[1].id=vendor-service
+spring.cloud.gateway.routes[1].uri=lb://vendor-service
+spring.cloud.gateway.routes[1].predicates[0]=Path=/api/vendors/**
+
+# ---- Product Service (Part 6) ----
+spring.cloud.gateway.routes[2].id=product-service
+spring.cloud.gateway.routes[2].uri=lb://product-service
+spring.cloud.gateway.routes[2].predicates[0]=Path=/api/products/**
+
+# ---- Order Service (Part 7) ----
+spring.cloud.gateway.routes[3].id=order-service
+spring.cloud.gateway.routes[3].uri=lb://order-service
+spring.cloud.gateway.routes[3].predicates[0]=Path=/api/orders/**
+
+# ---------- Actuator ----------
+management.endpoints.web.exposure.include=health,gateway
+
+# ---------- JWT ----------
+jwt.secret=mZq4t7w9z0CKbPeShVmYq3s6v9yBEHMcQfTjWnZr4u7x
+jwt.expiration-ms=86400000

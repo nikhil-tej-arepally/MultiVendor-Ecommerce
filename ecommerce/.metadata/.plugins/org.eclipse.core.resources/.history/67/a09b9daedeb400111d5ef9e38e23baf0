@@ -1,0 +1,5 @@
+package com.marketgrid.product.model;
+
+public class Product {
+
+}

@@ -1,0 +1,5 @@
+package com.marketgrid.vendor.exception;
+
+public class ResourceNotFoundException {
+
+}

@@ -1,0 +1,5 @@
+package com.marketgrid.product.dto;
+
+public class ProductResponse {
+
+}

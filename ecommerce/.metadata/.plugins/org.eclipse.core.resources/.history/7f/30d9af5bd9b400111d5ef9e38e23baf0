@@ -1,0 +1,5 @@
+package com.marketgrid.vendor.dto;
+
+public class VendorRegistrationRequest {
+
+}

@@ -1,0 +1,5 @@
+package com.marketgrid.common.security;
+
+public class JwtUtil {
+
+}

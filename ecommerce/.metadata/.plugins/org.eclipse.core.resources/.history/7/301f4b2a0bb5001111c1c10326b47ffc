@@ -1,0 +1,5 @@
+package com.marketgrid.user;
+
+public class PasswordGenerator {
+
+}

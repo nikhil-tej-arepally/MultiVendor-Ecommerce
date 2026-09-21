@@ -1,0 +1,5 @@
+package com.marketgrid.product.security;
+
+public class JwtAuthFilter {
+
+}

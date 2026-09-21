@@ -1,0 +1,5 @@
+package com.marketgrid.order.feign;
+
+public class ProductResponse {
+
+}

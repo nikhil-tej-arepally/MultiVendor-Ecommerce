@@ -1,0 +1,5 @@
+package com.marketgrid.product.controller;
+
+public class ProductController {
+
+}

@@ -1,0 +1,5 @@
+package com.marketgrid.product.exception;
+
+public class GlobalExceptionHandler {
+
+}
